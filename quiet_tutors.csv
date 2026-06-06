@@ -1,0 +1,8 @@
+tutor_id,name,subject,phone,email,last_session_date,days_since_session,reason,match_notes,suggested_action
+T015,Hannah Cohen,Biology,+61 419 553 802,hannah.cohen@gmail.com,2026-04-03,56,56 days since last session,exact name match,Check in and confirm availability for students.
+T001,Aarav Sharma,Maths,+61 412 003 118,aarav.sharma@gmail.com,2026-04-10,49,49 days since last session,exact name match,Check in and confirm availability for students.
+T003,Sarah Leung,Biology,+61 401 552 097,sarahleung.bio@gmail.com,2026-04-15,44,44 days since last session,exact name match,Check in and confirm availability for students.
+T012,Aisha Rahman,English,+61 423 615 708,aisha.rahman@gmail.com,2026-04-17,42,42 days since last session,exact name match,Check in and confirm availability for students.
+T004,John Smith,Physics,+61 478 220 615,jsmith.physics@gmail.com,2026-04-22,37,37 days since last session,exact name match,Check in and confirm availability for students.
+T006,Mei Tan,Maths,+61 431 660 942,mei.tan@gmail.com,2026-04-24,35,35 days since last session,exact name match,Check in and confirm availability for students.
+T008,Priya Nair,Physics,+61 415 002 776,priya.nair@gmail.com,2026-04-28,31,31 days since last session,exact name match,Check in and confirm availability for students.
